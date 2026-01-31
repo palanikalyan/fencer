@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="error">#D32F2F</color>
+    <color name="geofence_fill">#331976D2</color>
+    <color name="geofence_fill_disabled">#22757575</color>
+    <color name="geofence_stroke">#1976D2</color>
+    <color name="geofence_stroke_disabled">#757575</color>
+    <color name="mode_normal">#4CAF50</color>
+    <color name="mode_silent">#9E9E9E</color>
+    <color name="mode_vibrate">#FF9800</color>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="primary_variant">#0D47A1</color>
+    <color name="secondary">#26A69A</color>
+    <color name="secondary_variant">#00897B</color>
+    <color name="success">#388E3C</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="warning">#FFA000</color>
+    <string name="add_hotspot">Add Hotspot</string>
+    <string name="app_name">GeoSound Profile</string>
+    <string name="background_location_message">This app needs background location access to change your sound profile automatically when you enter or exit hotspot areas, even when the app is closed.\n\nPlease select \'Allow all the time\' on the next screen.</string>
+    <string name="background_location_title">Background Location Required</string>
+    <string name="cancel">Cancel</string>
+    <string name="continue_btn">Continue</string>
+    <string name="create_hotspot">Create Hotspot</string>
+    <string name="delete">Delete</string>
+    <string name="delete_hotspot_message">Are you sure you want to delete \'%s\'?</string>
+    <string name="delete_hotspot_title">Delete Hotspot</string>
+    <string name="dnd_permission_message">This app needs \'Do Not Disturb\' access to change your phone to Silent mode. Please enable it in the settings.</string>
+    <string name="dnd_permission_title">Do Not Disturb Access</string>
+    <string name="edit_hotspot">Edit Hotspot</string>
+    <string name="error_adding_hotspot">Failed to add hotspot: %s</string>
+    <string name="error_geofence_registration">Hotspot saved but geofence registration failed: %s</string>
+    <string name="error_permission_denied">Permission denied</string>
+    <string name="geofences_refreshed">Refreshed %d geofences</string>
+    <string name="hotspot_added">Hotspot \'%s\' added successfully</string>
+    <string name="hotspot_deleted">Hotspot \'%s\' deleted</string>
+    <string name="hotspot_disabled">Hotspot \'%s\' disabled</string>
+    <string name="hotspot_enabled">Hotspot \'%s\' enabled</string>
+    <string name="hotspot_name">Hotspot Name</string>
+    <string name="hotspot_updated">Hotspot \'%s\' updated</string>
+    <string name="hotspots">Hotspots</string>
+    <string name="later">Later</string>
+    <string name="location_permission_message">This app needs location access to monitor geofence areas and change your sound profile automatically.</string>
+    <string name="location_permission_title">Location Permission Required</string>
+    <string name="no_hotspots">No hotspots yet.\nLong press on the map to add one.</string>
+    <string name="normal">Normal</string>
+    <string name="notification_channel_description">Maintains geofence monitoring for sound profile changes</string>
+    <string name="notification_channel_name">Geofence Service</string>
+    <string name="notification_text">Monitoring %d location(s)</string>
+    <string name="notification_title">GeoSound Profile Active</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="radius">Radius</string>
+    <string name="save">Save</string>
+    <string name="silent">Silent</string>
+    <string name="sound_mode_enter">Sound Mode When Entering</string>
+    <string name="sound_mode_exit">Sound Mode When Exiting</string>
+    <string name="update">Update</string>
+    <string name="vibrate">Vibrate</string>
+    <style name="Theme.GeoSoundProfile" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/text_on_primary</item>
+        
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        
+        
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        
+        
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/text_on_primary</item>
+    </style>
+    <style name="Theme.GeoSoundProfile.Dialog" parent="Theme.Material3.Light.Dialog">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/secondary</item>
+    </style>
+</resources>

@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_label.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_label.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_bg_circle_primary.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\bg_circle_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_bg_chip_enter.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\bg_chip_enter.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_remove.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_remove.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_my_location.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_my_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_spinner_background.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\spinner_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_bg_dialog.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\bg_dialog.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_radius.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_radius.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_expand_less.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_expand_less.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_arrow_right.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_arrow_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\color_switch_thumb_selector.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\color\\switch_thumb_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_expand_more.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_expand_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_bg_button_delete.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\bg_button_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "com.geosoundprofile.app-debug-45:/layout_activity_main.xml.flat",
+        "source": "com.geosoundprofile.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\layout_item_hotspot.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\layout\\item_hotspot.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\drawable_bg_chip_exit.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\drawable\\bg_chip_exit.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\color_switch_track_selector.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\color\\switch_track_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-debug-45:\\layout_dialog_hotspot.xml.flat",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\layout\\dialog_hotspot.xml"
+    }
+]

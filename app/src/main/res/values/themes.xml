@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.GeoSoundProfile" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Primary colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Background and surface -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- Error colors -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Outline color -->
+        <item name="colorOutline">@color/divider</item>
+
+        <!-- Shape -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.GeoSoundProfile.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.GeoSoundProfile.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.GeoSoundProfile.Large</item>
+
+        <!-- Material Components -->
+        <item name="materialCardViewStyle">@style/Widget.GeoSoundProfile.CardView</item>
+        <item name="floatingActionButtonStyle">@style/Widget.GeoSoundProfile.FAB</item>
+        <item name="chipStyle">@style/Widget.GeoSoundProfile.Chip</item>
+        <item name="switchStyle">@style/Widget.GeoSoundProfile.Switch</item>
+    </style>
+
+    <!-- Shape Appearances -->
+    <style name="ShapeAppearance.GeoSoundProfile.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearance.GeoSoundProfile.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.GeoSoundProfile.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- Card Style -->
+    <style name="Widget.GeoSoundProfile.CardView" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <!-- FAB Style -->
+    <style name="Widget.GeoSoundProfile.FAB" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/fab_background</item>
+        <item name="tint">@color/fab_icon</item>
+        <item name="elevation">6dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.GeoSoundProfile.FAB</item>
+    </style>
+
+    <style name="ShapeAppearance.GeoSoundProfile.FAB" parent="ShapeAppearance.Material3.Corner.Full">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <!-- FAB Primary (colored background) -->
+    <style name="Widget.GeoSoundProfile.FAB.Primary">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/white</item>
+    </style>
+
+    <!-- Chip Style -->
+    <style name="Widget.GeoSoundProfile.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipBackgroundColor">@color/card_background_alt</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="checkedIconEnabled">false</item>
+    </style>
+
+    <!-- Switch Style -->
+    <style name="Widget.GeoSoundProfile.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="trackTint">@color/switch_track_selector</item>
+        <item name="thumbTint">@color/switch_thumb_selector</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="TextAppearance.GeoSoundProfile.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.GeoSoundProfile.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.GeoSoundProfile.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.GeoSoundProfile.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_hint</item>
+    </style>
+
+</resources>

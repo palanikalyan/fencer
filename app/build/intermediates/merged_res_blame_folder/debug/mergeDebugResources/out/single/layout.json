@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-mergeDebugResources-44:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.geosoundprofile.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.geosoundprofile.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-mergeDebugResources-44:\\layout\\item_hotspot.xml",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\layout\\item_hotspot.xml"
+    },
+    {
+        "merged": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-mergeDebugResources-44:\\layout\\dialog_hotspot.xml",
+        "source": "C:\\Users\\User1\\.gradle\\daemon\\8.7\\com.geosoundprofile.app-main-47:\\layout\\dialog_hotspot.xml"
+    }
+]

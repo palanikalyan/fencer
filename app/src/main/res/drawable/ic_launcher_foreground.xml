@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Location Pin with Sound Waves -->
+    <group android:translateX="27" android:translateY="27">
+        <!-- Location pin -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M27,4C18.16,4 11,11.16 11,20c0,11.25 16,30 16,30s16,-18.75 16,-30c0,-8.84 -7.16,-16 -16,-16zM27,26c-3.31,0 -6,-2.69 -6,-6s2.69,-6 6,-6 6,2.69 6,6 -2.69,6 -6,6z"/>
+        <!-- Sound wave 1 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M40,10c2.5,3 4,7 4,12s-1.5,9 -4,12"
+            android:strokeWidth="2"
+            android:strokeColor="#FFFFFF"
+            android:fillAlpha="0"/>
+        <!-- Sound wave 2 -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M45,6c3.5,4 5.5,9.5 5.5,16s-2,12 -5.5,16"
+            android:strokeWidth="2"
+            android:strokeColor="#FFFFFF"
+            android:fillAlpha="0"/>
+    </group>
+</vector>

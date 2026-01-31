@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#F59E0B</color>
+    <color name="accent_light">#FCD34D</color>
+    <color name="background">#F8FAFC</color>
+    <color name="black">#000000</color>
+    <color name="border">#CBD5E1</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_background_alt">#F1F5F9</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="enter_bg">#D1FAE5</color>
+    <color name="enter_color">#10B981</color>
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="exit_bg">#E0E7FF</color>
+    <color name="exit_color">#6366F1</color>
+    <color name="fab_background">#FFFFFF</color>
+    <color name="fab_icon">#6366F1</color>
+    <color name="geofence_fill">#336366F1</color>
+    <color name="geofence_stroke">#6366F1</color>
+    <color name="info">#3B82F6</color>
+    <color name="info_light">#DBEAFE</color>
+    <color name="location_accuracy">#2210B981</color>
+    <color name="mode_normal">#22C55E</color>
+    <color name="mode_normal_bg">#DCFCE7</color>
+    <color name="mode_silent">#8B5CF6</color>
+    <color name="mode_silent_bg">#F3E8FF</color>
+    <color name="mode_vibrate">#F59E0B</color>
+    <color name="mode_vibrate_bg">#FEF3C7</color>
+    <color name="primary">#6366F1</color>
+    <color name="primary_container">#E0E7FF</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_light">#A5B4FC</color>
+    <color name="ripple">#1A6366F1</color>
+    <color name="secondary">#10B981</color>
+    <color name="secondary_dark">#059669</color>
+    <color name="secondary_light">#6EE7B7</color>
+    <color name="status_bar">#4F46E5</color>
+    <color name="success">#22C55E</color>
+    <color name="success_light">#DCFCE7</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_disabled">#CBD5E1</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FEF3C7</color>
+    <color name="white">#FFFFFF</color>
+    <string name="add_hotspot">Add Hotspot</string>
+    <string name="app_name">GeoSound Profile</string>
+    <string name="background_location_message">This app needs background location access to change your sound profile automatically when you enter or exit hotspot areas, even when the app is closed.\n\nPlease select \'Allow all the time\' on the next screen.</string>
+    <string name="background_location_title">Background Location Required</string>
+    <string name="cancel">Cancel</string>
+    <string name="continue_btn">Continue</string>
+    <string name="create_hotspot">Create Hotspot</string>
+    <string name="delete">Delete</string>
+    <string name="delete_hotspot_message">Are you sure you want to delete \'%s\'?</string>
+    <string name="delete_hotspot_title">Delete Hotspot</string>
+    <string name="dnd_permission_message">This app needs \'Do Not Disturb\' access to change your phone to Silent mode. Please enable it in the settings.</string>
+    <string name="dnd_permission_title">Do Not Disturb Access</string>
+    <string name="edit_hotspot">Edit Hotspot</string>
+    <string name="enter_sound_mode">When Entering</string>
+    <string name="error_adding_hotspot">Failed to add hotspot: %s</string>
+    <string name="error_geofence_registration">Hotspot saved but geofence registration failed: %s</string>
+    <string name="error_permission_denied">Permission denied</string>
+    <string name="exit_sound_mode">When Exiting</string>
+    <string name="geofences_refreshed">Refreshed %d geofences</string>
+    <string name="hotspot_added">Hotspot \'%s\' added successfully</string>
+    <string name="hotspot_deleted">Hotspot \'%s\' deleted</string>
+    <string name="hotspot_disabled">Hotspot \'%s\' disabled</string>
+    <string name="hotspot_enabled">Hotspot \'%s\' enabled</string>
+    <string name="hotspot_name">Hotspot Name</string>
+    <string name="hotspot_updated">Hotspot \'%s\' updated</string>
+    <string name="hotspots">Hotspots</string>
+    <string name="later">Later</string>
+    <string name="location_permission_message">This app needs location access to monitor geofence areas and change your sound profile automatically.</string>
+    <string name="location_permission_title">Location Permission Required</string>
+    <string name="no_hotspots">No hotspots yet.\nLong press on the map to add one.</string>
+    <string name="normal">Normal</string>
+    <string name="notification_channel_description">Maintains geofence monitoring for sound profile changes</string>
+    <string name="notification_channel_name">Geofence Service</string>
+    <string name="notification_text">Monitoring %d location(s)</string>
+    <string name="notification_title">GeoSound Profile Active</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="radius">Radius</string>
+    <string name="save">Save</string>
+    <string name="silent">Silent</string>
+    <string name="sound_mode_enter">Sound Mode When Entering</string>
+    <string name="sound_mode_exit">Sound Mode When Exiting</string>
+    <string name="update">Update</string>
+    <string name="vibrate">Vibrate</string>
+    <style name="ShapeAppearance.GeoSoundProfile.FAB" parent="ShapeAppearance.Material3.Corner.Full">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.GeoSoundProfile.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.GeoSoundProfile.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="ShapeAppearance.GeoSoundProfile.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="TextAppearance.GeoSoundProfile.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="TextAppearance.GeoSoundProfile.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">@color/text_hint</item>
+    </style>
+    <style name="TextAppearance.GeoSoundProfile.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="TextAppearance.GeoSoundProfile.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+    <style name="Theme.GeoSoundProfile" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+
+        
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        
+        <item name="colorOutline">@color/divider</item>
+
+        
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.GeoSoundProfile.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.GeoSoundProfile.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.GeoSoundProfile.Large</item>
+
+        
+        <item name="materialCardViewStyle">@style/Widget.GeoSoundProfile.CardView</item>
+        <item name="floatingActionButtonStyle">@style/Widget.GeoSoundProfile.FAB</item>
+        <item name="chipStyle">@style/Widget.GeoSoundProfile.Chip</item>
+        <item name="switchStyle">@style/Widget.GeoSoundProfile.Switch</item>
+    </style>
+    <style name="Widget.GeoSoundProfile.CardView" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+    <style name="Widget.GeoSoundProfile.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipBackgroundColor">@color/card_background_alt</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="checkedIconEnabled">false</item>
+    </style>
+    <style name="Widget.GeoSoundProfile.FAB" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/fab_background</item>
+        <item name="tint">@color/fab_icon</item>
+        <item name="elevation">6dp</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.GeoSoundProfile.FAB</item>
+    </style>
+    <style name="Widget.GeoSoundProfile.FAB.Primary">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/white</item>
+    </style>
+    <style name="Widget.GeoSoundProfile.Switch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="trackTint">@color/switch_track_selector</item>
+        <item name="thumbTint">@color/switch_thumb_selector</item>
+    </style>
+</resources>

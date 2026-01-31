@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#6366F1</color>
+    <color name="primary_dark">#4F46E5</color>
+    <color name="primary_light">#A5B4FC</color>
+    <color name="primary_container">#E0E7FF</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#10B981</color>
+    <color name="secondary_dark">#059669</color>
+    <color name="secondary_light">#6EE7B7</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#F59E0B</color>
+    <color name="accent_light">#FCD34D</color>
+
+    <!-- Status Colors -->
+    <color name="success">#22C55E</color>
+    <color name="success_light">#DCFCE7</color>
+    <color name="warning">#F59E0B</color>
+    <color name="warning_light">#FEF3C7</color>
+    <color name="error">#EF4444</color>
+    <color name="error_light">#FEE2E2</color>
+    <color name="info">#3B82F6</color>
+    <color name="info_light">#DBEAFE</color>
+
+    <!-- Neutral Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_background_alt">#F1F5F9</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="text_disabled">#CBD5E1</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Divider and Border -->
+    <color name="divider">#E2E8F0</color>
+    <color name="border">#CBD5E1</color>
+
+    <!-- Sound Mode Colors -->
+    <color name="mode_silent">#8B5CF6</color>
+    <color name="mode_silent_bg">#F3E8FF</color>
+    <color name="mode_vibrate">#F59E0B</color>
+    <color name="mode_vibrate_bg">#FEF3C7</color>
+    <color name="mode_normal">#22C55E</color>
+    <color name="mode_normal_bg">#DCFCE7</color>
+
+    <!-- Enter/Exit Colors -->
+    <color name="enter_color">#10B981</color>
+    <color name="enter_bg">#D1FAE5</color>
+    <color name="exit_color">#6366F1</color>
+    <color name="exit_bg">#E0E7FF</color>
+
+    <!-- Map Overlay -->
+    <color name="geofence_fill">#336366F1</color>
+    <color name="geofence_stroke">#6366F1</color>
+    <color name="location_accuracy">#2210B981</color>
+
+    <!-- FAB Colors -->
+    <color name="fab_background">#FFFFFF</color>
+    <color name="fab_icon">#6366F1</color>
+
+    <!-- Ripple -->
+    <color name="ripple">#1A6366F1</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#4F46E5</color>
+</resources>
